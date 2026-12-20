@@ -1,0 +1,26 @@
+name: Kairo Model Tests
+
+on:
+  push:
+    branches:
+      - aihq/kairo-recovery-v2
+  pull_request:
+    paths:
+      - 'scripts/preview-v1-to-v2.js'
+      - 'tests/kairo-v2-migration.test.js'
+      - 'docs/DATA_MODEL_V2.md'
+      - 'supabase/migrations/**'
+
+permissions:
+  contents: read
+
+jobs:
+  model-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run canonical data-model migration tests
+        run: node --test tests/kairo-v2-migration.test.js
