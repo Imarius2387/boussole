@@ -1,10 +1,12 @@
-# AI-HQ Recovery — Cairo / Boussole
+# AI-HQ Recovery — Kairo / Boussole
 
 Status: architecture recovery, no destructive rewrite.
 
+Canonical product name: **Kairo**.
+
 ## Reconstructed product intent
 
-Cairo/Boussole is not a generic task manager. It is a personal control plane intended to:
+Kairo/Boussole is not a generic task manager. It is a personal control plane intended to:
 - centralize raw capture, tasks, routines and calendar;
 - model short/mid/long-term goals;
 - connect goals to projects;
@@ -15,7 +17,7 @@ Cairo/Boussole is not a generic task manager. It is a personal control plane int
 - link out to external project workspaces (ChatGPT, Claude, GitHub, etc.);
 - help the user allocate attention according to their real priorities rather than novelty/impulse.
 
-AI-HQ remains separate: it is the project-development/orchestration engine. Cairo should consume project status and direct time/attention; it should not duplicate each project's full development workspace.
+AI-HQ remains separate: it is the project-development/orchestration engine. Kairo should consume project status and direct time/attention; it should not duplicate each project's full development workspace.
 
 ## Current reusable assets
 
@@ -40,7 +42,7 @@ The current implementation polls browser geolocation with foreground JavaScript 
 
 ## Target architecture
 
-### Layer A — Cairo Core
+### Layer A — Kairo Core
 Shared domain model and prioritization logic:
 VISION → LIFE DOMAINS → GOALS → PROJECTS → MILESTONES → TASKS/ROUTINES/EVENTS → ACTUAL ACTIVITY/TIME.
 
@@ -71,7 +73,7 @@ Supabase or successor:
 - privacy/access rules.
 
 ### Layer E — AI-HQ bridge
-Cairo stores a compact Project Card / status per external project:
+Kairo stores a compact Project Card / status per external project:
 - objective
 - priority
 - maturity
@@ -82,7 +84,7 @@ Cairo stores a compact Project Card / status per external project:
 - time spent
 - expected next time allocation.
 
-Cairo does not import the entire project context.
+Kairo does not import the entire project context.
 
 ## Canonical hierarchy
 
