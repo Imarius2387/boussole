@@ -1,4 +1,4 @@
-# Open-source Component Review — Cairo v2
+# Open-source Component Review — Kairo v2
 
 These projects are candidates/reference implementations, not automatic dependencies.
 
@@ -10,7 +10,7 @@ Potential use:
 
 AI-HQ posture:
 REFERENCE / potential integration.
-Do not rebuild desktop activity detection inside Cairo if ActivityWatch can expose sufficient structured data.
+Do not rebuild desktop activity detection inside Kairo if ActivityWatch can expose sufficient structured data.
 
 ## owntracks/android + owntracks/ios + owntracks/recorder
 Potential use:
@@ -20,7 +20,7 @@ Potential use:
 
 AI-HQ posture:
 REFERENCE first.
-Cairo's UX/data ontology remains its own; reuse patterns or integrate only if fit/security/maintenance justify it.
+Kairo's UX/data ontology remains its own; reuse patterns or integrate only if fit/security/maintenance justify it.
 
 ## binwiederhier/ntfy
 Potential use:
@@ -40,7 +40,7 @@ Potential use:
 
 AI-HQ posture:
 REFERENCE, not replacement.
-Cairo's differentiator is goal/time/context integration; importing a full task manager could increase complexity.
+Kairo's differentiator is goal/time/context integration; importing a full task manager could increase complexity.
 
 ## iSoron/uhabits
 Potential use:
@@ -57,7 +57,7 @@ For each candidate:
 4. data ownership/privacy;
 5. integration cost;
 6. portability;
-7. whether adopting it preserves Cairo's canonical data model.
+7. whether adopting it preserves Kairo's canonical data model.
 
-Do not turn Cairo into a collection of loosely connected third-party apps.
-Use external tools as sensors/services behind one Cairo data model.
+Do not turn Kairo into a collection of loosely connected third-party apps.
+Use external tools as sensors/services behind one Kairo data model.
