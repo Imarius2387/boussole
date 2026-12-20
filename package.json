@@ -4,7 +4,9 @@
   "description": "Boussole — Life OS personnel d'Imanol Dupuy Muret",
   "scripts": {
     "dev": "npx serve . -p 3000 --no-clipboard",
-    "start": "npx serve . -p 3000"
+    "start": "npx serve . -p 3000",
+    "model:preview": "node scripts/preview-v1-to-v2.js",
+    "test:model": "node --test tests/kairo-v2-migration.test.js"
   },
   "devDependencies": {
     "serve": "^14.2.0"
