@@ -1,8 +1,8 @@
-# Cairo v2 — Personal Control Plane Architecture
+# Kairo v2 — Personal Control Plane Architecture
 
 ## 1. Product boundary
 
-Cairo answers:
+Kairo answers:
 - What matters?
 - What should I do now?
 - What am I neglecting?
