@@ -123,12 +123,26 @@ Routine scheduling/prioritization should not invoke a full multi-agent board.
 Board triggers:
 impact × irreversibility × uncertainty × cross-domain coupling.
 
+## Recovery status
+
+- Canonical product name: Kairo.
+- Canonical data model: CREATED.
+- Non-destructive v1 → v2 migration strategy: CREATED.
+- Migration preview mapper: CREATED + TESTED on synthetic regression cases.
+- GitHub Actions model test: PASS.
+- Proposed Supabase v2 foundation schema: CREATED, NOT APPLIED.
+- Real v1 user-data migration preview: BLOCKED on private export.
+- Mobile native-capability choice: NOT YET DECIDED.
+
 ## Next architecture gates
 
-1. Decide mobile shell strategy (hybrid/native/shared-core).
-2. Normalize data model before new UI work.
-3. Build event/time ledger and project registry.
-4. Implement reliable native location + notifications.
-5. Connect projects and time tracking.
-6. Rebuild the one-page dashboard over the normalized model.
-7. Add health/device integrations after core tracking is stable.
+1. **HUMAN-ACTION:** provide a current Kairo/Boussole v1 JSON backup/export privately for migration preview.
+2. Run the v1 → v2 mapper against the real export and produce a parity/gap report without writing to Supabase.
+3. Fix any mapping ambiguity and extend regression tests.
+4. Review/complete RLS for all v2 child tables.
+5. Only then create v2 Supabase tables in shadow mode.
+6. Build project registry + actual-time ledger vertical slice.
+7. Choose/test the smallest native mobile strategy for reliable GPS + notifications.
+8. Connect AI-HQ Project Cards and work-session tracking.
+9. Rebuild the one-page dashboard on the validated model.
+10. Add health/watch integrations after core tracking is stable.
