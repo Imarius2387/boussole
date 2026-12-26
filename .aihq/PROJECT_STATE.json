@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 1,
+  "revision": 2,
   "project": "KAIRO-WHY",
   "objective": "Prototype accessible, immersive, temporal future visualization with synthetic data and canonical KAIRO contracts",
   "integration_branch": "feat/kairo-why",
@@ -13,12 +13,21 @@
       "task": "WHY-001",
       "provider": "codex",
       "branch": "feat/why-001"
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-26T16:24:39.054614+00:00",
+      "action": "CHECKPOINT",
+      "task": "WHY-001",
+      "provider": "codex",
+      "commit": "4901af9e57d41d36a1e222f182e5732658019e66",
+      "status": "REVIEW"
     }
   ],
   "tasks": {
     "WHY-001": {
       "title": "Audit existing interfaces and publish synthetic contract; no real data or migration",
-      "status": "ACTIVE",
+      "status": "REVIEW",
       "scopes": [
         "docs/why/contract.md"
       ],
@@ -26,7 +35,16 @@
       "owner": "codex",
       "branch": "feat/why-001",
       "token": "0f3f13e9177c31877b345659900d985e",
-      "base_commit": "c38d45a3f3f7ada46f4fb0ac864ec5331afa72f1"
+      "base_commit": "c38d45a3f3f7ada46f4fb0ac864ec5331afa72f1",
+      "checkpoint": {
+        "commit": "4901af9e57d41d36a1e222f182e5732658019e66",
+        "branch": "feat/why-001",
+        "next_action": "Independent Anthropic review at exact commit; rerun baseline tests and contract fixture; then integrate feature branch only if VERIFIED",
+        "tests": "PASS",
+        "evidence": "Producer: 9/9 Python continuity; 2/2 Node migration; node --check app.js PASS; fixture JSON/reference checks and 7/7 known balances PASS; exact baseline blobs verified; remote comparison only docs/why/contract.md. No functional preview yet (G0 document). TLS Git CLI unavailable; pinned CLI transition via connector transport, non-force CAS.",
+        "author": "codex",
+        "at": "2026-12-26T16:24:39.054593+00:00"
+      }
     },
     "WHY-002": {
       "title": "Build navigable 3D scene from synthetic contract",
