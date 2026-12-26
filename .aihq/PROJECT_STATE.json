@@ -1,19 +1,32 @@
 {
   "schema_version": 1,
-  "revision": 0,
+  "revision": 1,
   "project": "KAIRO-WHY",
   "objective": "Prototype accessible, immersive, temporal future visualization with synthetic data and canonical KAIRO contracts",
   "integration_branch": "feat/kairo-why",
   "aihq_commit": "b2cdfc13668b915384146f14c31ff6b42a37f833",
-  "events": [],
+  "events": [
+    {
+      "revision": 1,
+      "at": "2026-12-26T16:20:32.852221+00:00",
+      "action": "CLAIM",
+      "task": "WHY-001",
+      "provider": "codex",
+      "branch": "feat/why-001"
+    }
+  ],
   "tasks": {
     "WHY-001": {
       "title": "Audit existing interfaces and publish synthetic contract; no real data or migration",
-      "status": "READY",
+      "status": "ACTIVE",
       "scopes": [
         "docs/why/contract.md"
       ],
-      "depends_on": []
+      "depends_on": [],
+      "owner": "codex",
+      "branch": "feat/why-001",
+      "token": "0f3f13e9177c31877b345659900d985e",
+      "base_commit": "c38d45a3f3f7ada46f4fb0ac864ec5331afa72f1"
     },
     "WHY-002": {
       "title": "Build navigable 3D scene from synthetic contract",
