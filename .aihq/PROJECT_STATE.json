@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "revision": 0,
+  "project": "KAIRO-WHY",
+  "objective": "Prototype accessible, immersive, temporal future visualization with synthetic data and canonical KAIRO contracts",
+  "integration_branch": "feat/kairo-why",
+  "aihq_commit": "b2cdfc13668b915384146f14c31ff6b42a37f833",
+  "events": [],
+  "tasks": {
+    "WHY-001": {
+      "title": "Audit existing interfaces and publish synthetic contract; no real data or migration",
+      "status": "READY",
+      "scopes": [
+        "docs/why/contract.md"
+      ],
+      "depends_on": []
+    },
+    "WHY-002": {
+      "title": "Build navigable 3D scene from synthetic contract",
+      "status": "READY",
+      "scopes": [
+        "src/why/scene",
+        "tests/why/scene"
+      ],
+      "depends_on": [
+        "WHY-001"
+      ]
+    },
+    "WHY-003": {
+      "title": "Build synthetic finance adapter and temporal controls",
+      "status": "READY",
+      "scopes": [
+        "src/why/finance",
+        "tests/why/finance"
+      ],
+      "depends_on": [
+        "WHY-001"
+      ]
+    },
+    "WHY-004": {
+      "title": "Integrate scene and timeline; verify preview and performance",
+      "status": "READY",
+      "scopes": [
+        "src/why",
+        "tests/why",
+        "docs/why/preview.md"
+      ],
+      "depends_on": [
+        "WHY-002",
+        "WHY-003"
+      ]
+    }
+  }
+}
