@@ -1,0 +1,24 @@
+test_cli_roundtrip_two_clones (test_continuity.RemoteTests.test_cli_roundtrip_two_clones) ... ok
+test_real_git_cas_and_scope (test_continuity.RemoteTests.test_real_git_cas_and_scope) ... ok
+test_adapter_sync_drift (test_continuity.StateTests.test_adapter_sync_drift) ... ok
+test_conflicts (test_continuity.StateTests.test_conflicts) ... ok
+test_invalid_scope (test_continuity.StateTests.test_invalid_scope) ... ok
+test_parallel (test_continuity.StateTests.test_parallel) ... ok
+test_recover (test_continuity.StateTests.test_recover) ... ok
+test_review_fail (test_continuity.StateTests.test_review_fail) ... ok
+test_switch (test_continuity.StateTests.test_switch) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.968s
+
+OK
+✔ migrates intent and separates planned from actual time (10.089512ms)
+✔ does not duplicate one actual interval across contextual areas (0.185582ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 240.870595

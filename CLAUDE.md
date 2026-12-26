@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # CONTEXTE PROJET — Boussole Life OS
 
 > Ce fichier est la mémoire du projet. À lire en priorité avant toute modification.

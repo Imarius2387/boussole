@@ -1,0 +1,12 @@
+{
+  "repository": "Imarius2387/ai-hq-project-os",
+  "commit": "b2cdfc13668b915384146f14c31ff6b42a37f833",
+  "branch": "feat/universal-continuity-v1",
+  "loader": "installer/universal-bootstrap-loader.md",
+  "protocol": "project-os/provider-continuity.md",
+  "roles": ["product-strategy", "qa-testing", "technical-architecture"],
+  "runtime": "interop/continuity.py",
+  "integration_branch": "feat/kairo-why",
+  "state_branch": "aihq/why-state",
+  "status": "PILOT_NOT_LIVE_VALIDATED"
+}

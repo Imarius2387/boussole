@@ -1,0 +1,10 @@
+{
+  ".agents/skills/aihq-continuity/SKILL.md": "08900a59161d3ca0f5eb2c6ad2e391a20eefa71380b70aafbc293a32ccf6d4cd",
+  ".claude/agents/aihq-product-strategy.md": "51ebdcf82fdb6023852d44623c4f2e2725353629e1d69bcd54cdc90574beb43d",
+  ".claude/agents/aihq-qa-testing.md": "cc7c4f29a4e410b3e0135b58fa477ea3da1a4d5a1a8cb49a06765586c8c8f8dc",
+  ".claude/agents/aihq-technical-architecture.md": "d8decabf85d72ff6094f53a6d3a8e6954daddd5e1d7d98c5902aa2aa3e3832d8",
+  ".claude/skills/aihq-continuity/SKILL.md": "08900a59161d3ca0f5eb2c6ad2e391a20eefa71380b70aafbc293a32ccf6d4cd",
+  ".codex/agents/aihq-product-strategy.toml": "2c03faf12b0f4475ebdeb2e4835f0179e414ec96f1e55e9734308b725b8048e1",
+  ".codex/agents/aihq-qa-testing.toml": "821e4bf852ea9cf65c311ac96f75affad2d3b0dfdaf1d22c89c52b937cb413cc",
+  ".codex/agents/aihq-technical-architecture.toml": "bff602eb37996584aad9fa921f2364cfa850441f702650c68045dafac3f0a22a"
+}

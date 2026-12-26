@@ -1,0 +1,5 @@
+---
+name: aihq-continuity
+description: Use at project start, provider switch, task claim, checkpoint, review, quota interruption, or concurrent development in an AI-HQ coordinated Git project.
+---
+Read the pinned AI-HQ release and project AGENTS.md; load only necessary charters. Run the project continuity CLI status against its coordination branch. Claim ownership before edits. Work exclusively on assigned branch/scopes, commit and push small checkpoints before quota exhaustion. Record exact remote commit, remaining action, tests and reproducible evidence; do not record secrets or personal data. Pause to hand off or submit for independent review. Resume the exact published branch and checkpoint; if access or proof is missing stop and identify owner/blocker. Never force push, merge main/master, fabricate verification, or assume session history is shared. On conflict reload status; do not overwrite another provider's claim. If no terminal, ask the coding executor to run the same protocol; read-only chat cannot reserve a task.

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "git": {"common": "GitHub origin, Git CLI", "status": "connector write and local bare remote tested", "live_both_provider_accounts":"NOT_TESTED"},
+  "drive": {"common": "private source index and reference folder", "chatgpt": "connector available", "claude": "NOT_TESTED"},
+  "coding": {"codex":"executable found, invocation NOT_TESTED", "claude-code":"not found in current executor"},
+  "skills": {"common":"generated identical continuity skill; adapter drift checked", "native_discovery":"NOT_TESTED", "superpowers":"optional marketplace; installation NOT_TESTED"},
+  "testing": {"common":"Python unittest + Node test", "browser":"NOT_TESTED"},
+  "quota": {"mode":"manual checkpoint and switch", "automatic_detection":"NOT_IMPLEMENTED"},
+  "cost": {"paid_calls":false,"remote_gpu":false}
+}
